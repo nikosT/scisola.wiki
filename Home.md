@@ -1,3 +1,8 @@
+![scisola](https://github.com/nikosT/scisola/blob/master/scisola_dev/dsg/logo/logo5.png)
+User Guide
+
+***
+
 ## DOWNLOADING
 
 First of all, you will need to download these 2 folders:
@@ -60,3 +65,17 @@ After that on mysql's shell prompt type:
 
 If the entire installation process is completed.
 You just execute the file scisola/scisola.py by running >>> `python scisola.py`
+
+***
+
+## SCREENSHOTS
+Scisola Main screen:
+![scisola_main_screen](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola.png)
+![scisola_main_screen2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola-1.png)
+Scisola Main buttons:
+![scisola_main_buttons](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola_buttons.png)
+![scisola_settings](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings.png)
+![scisola_settings-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-1.png)
+![scisola_settings-2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-2.png)
+![scisola_settings-3](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-3.png)
+
