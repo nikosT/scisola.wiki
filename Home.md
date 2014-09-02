@@ -15,9 +15,12 @@ Contains the ISOLA source code calibrated for scisola software (actually scisola
 #### scisola_tools/crustal.dat
 A sample of the crustal model that will be used. You can modify it at your needs.
 
+#### scisola_tools/scisola.sql
+The MySQL database schema of scisola database.
 
 ## INSTALLATION
 
+#### Python
 * You need to install these python libraries (some of them are already installed):
     + PyQt4 (4.8.4)
     + ObsPy (0.8.4)
@@ -40,9 +43,18 @@ A sample of the crustal model that will be used. You can modify it at your needs
     + sys
     + datetime
 
-    Python language version: (2.7.4):
-* You have to compile the ISOLA code by running the compile.sh but you need to have already installed the gfortran at your Linux OS.
+    Python language version: (2.7.4)
 
+#### ISOLA
+* You have to compile the ISOLA code by running the compile.sh but you need to have already installed the gfortran at your Linux OS. After running the script, 6 files will be created: gr_xyz, elemse, isola12c, norm12c, dsretc, kagan.
+
+#### DATABASE
+* In order to install database login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
+After that on mysql's shell prompt type:
+
+  `create database scisola`
+
+  `source scisola.sql`
 
 ## EXECUTION
 
