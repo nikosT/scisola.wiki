@@ -78,14 +78,18 @@ Main Screen:
 ![scisola_main_screen](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola.png)
 ![scisola_main_screen2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola-1.png)
 
-Settings:
+Settings Screen:
 
 ![scisola_settings](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings.png)
 ![scisola_settings-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-1.png)
 ![scisola_settings-2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-2.png)
 ![scisola_settings-3](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-3.png)
 
-Review:
+Stations/Streams Screen:
+
+![scisola_stations](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-stations.png)
+
+Review Screen:
 
 ![scisola_review](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review.png)
 ![scisola_review-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-1.png)
@@ -97,4 +101,9 @@ Review:
 ![scisola_review-7](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-7.png)
 
 Search Screen:
+
 ![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-search.png)
+
+Minimized View:
+
+![scisola_minimize](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-1.png)
