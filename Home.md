@@ -11,17 +11,13 @@ First of all, you will need to download these 2 folders:
 
 ## USAGE
 
-#### scisola
-Contains the scisola source code.
+| File/Folder   | Description |
+|----------|:-------------|
+| **scisola** |  _contains the scisola source code_ |
+| **scisola_tools/ISOLA** | _contains the ISOLA source code calibrated for scisola software (actually scisola_tools/ISOLA)_|
+| **scisola_tools/crustal.dat** | _a sample of the crustal model that will be used. You can modify it at your needs_ |
+| **scisola_tools/scisola.sql** | _the MySQL database schema of scisola database_ |
 
-#### scisola_tools/ISOLA
-Contains the ISOLA source code calibrated for scisola software (actually scisola_tools/ISOLA).
-
-#### scisola_tools/crustal.dat
-A sample of the crustal model that will be used. You can modify it at your needs.
-
-#### scisola_tools/scisola.sql
-The MySQL database schema of scisola database.
 
 ## INSTALLATION
 
