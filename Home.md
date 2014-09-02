@@ -69,13 +69,17 @@ You just execute the file scisola/scisola.py by running >>> `python scisola.py`
 ***
 
 ## SCREENSHOTS
-Scisola Main screen:
+Login Screen:
+![scisola_main_screen](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-database%20configuration.png)
+
+Main Screen:
 ![scisola_main_screen](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola.png)
 ![scisola_main_screen2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola-1.png)
-Scisola Main buttons:
-![scisola_main_buttons](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola_buttons.png)
+
+Settings:
 ![scisola_settings](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings.png)
 ![scisola_settings-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-1.png)
 ![scisola_settings-2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-2.png)
 ![scisola_settings-3](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-3.png)
-
+Scisola Review:
+![scisola_review-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-1.png)
