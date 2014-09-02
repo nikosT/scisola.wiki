@@ -70,16 +70,31 @@ You just execute the file scisola/scisola.py by running >>> `python scisola.py`
 
 ## SCREENSHOTS
 Login Screen:
+
 ![scisola_main_screen](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-database%20configuration.png)
 
 Main Screen:
+
 ![scisola_main_screen](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola.png)
 ![scisola_main_screen2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-scisola-1.png)
 
 Settings:
+
 ![scisola_settings](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings.png)
 ![scisola_settings-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-1.png)
 ![scisola_settings-2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-2.png)
 ![scisola_settings-3](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-Settings-3.png)
-Scisola Review:
+
+Review:
+
+![scisola_review](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review.png)
 ![scisola_review-1](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-1.png)
+![scisola_review-2](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-8.png)
+![scisola_review-3](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-9.png)
+![scisola_review-4](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-10.png)
+![scisola_review-5](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-11.png)
+![scisola_review-6](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-6.png)
+![scisola_review-7](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-review-7.png)
+
+Search Screen:
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-search.png)
