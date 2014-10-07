@@ -53,14 +53,14 @@ First of all, you will need to download these 2 folders:
 * In order to install database login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
 After that on mysql's shell prompt type:
 
-  `create database scisola`
+  `create database scisola;`
 
-  `source scisola.sql`
+  `source scisola.sql;`
 
 ## EXECUTION
 
 If the entire installation process is completed.
-You just execute the file scisola/scisola.py by running >>> `python scisola.py`
+You just execute the file scisola/scisola.py by running `python scisola.py`
 
 ***
 
