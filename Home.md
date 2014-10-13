@@ -2,6 +2,8 @@
 User Guide
 
 ***
+## scisola web page
+http://students.ceid.upatras.gr/~triantafyl/scisola/
 
 ## DOWNLOADING
 
