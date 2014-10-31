@@ -6,8 +6,10 @@ User Guide
 http://students.ceid.upatras.gr/~triantafyl/scisola/
 
 ## scisola mailing list
-To subscribe to the scisola mailing list send a blank e-mail to: scisola+subscribe@googlegroups.com<br>
-To unsubscribe from the scisola mailing list send a blank e-mail to: scisola+unsubscribe@googlegroups.com<br>
+To subscribe to the scisola mailing list send a blank e-mail to: scisola+subscribe@googlegroups.com
+
+To unsubscribe from the scisola mailing list send a blank e-mail to: scisola+unsubscribe@googlegroups.com
+
 To send a message to the scisola mailing list, send an e-mail to scisola@googlegroups.com
 
 ## DOWNLOADING
