@@ -107,6 +107,3 @@ Search Screen:
 
 ![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-search.png)
 
-Minimized View:
-
-![scisola_minimize](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-1.png)
