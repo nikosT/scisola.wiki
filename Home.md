@@ -5,6 +5,9 @@ User Guide
 ## scisola web page
 http://students.ceid.upatras.gr/~triantafyl/scisola/
 
+A more extensive description of scisola can be found here:
+http://students.ceid.upatras.gr/~triantafyl/scisola/master_thesis.pdf
+
 ## scisola mailing list
 To subscribe send a blank e-mail to: scisola+subscribe@googlegroups.com<br>
 To unsubscribe send a blank e-mail to: scisola+unsubscribe@googlegroups.com<br>
