@@ -5,7 +5,8 @@ User Guide
 ## scisola web page
 http://students.ceid.upatras.gr/~triantafyl/scisola/
 
-A more extensive description of scisola can be found here:
+## more
+A more extensive description of scisola can be found here:<br>
 http://students.ceid.upatras.gr/~triantafyl/scisola/master_thesis.pdf
 
 ## scisola mailing list
