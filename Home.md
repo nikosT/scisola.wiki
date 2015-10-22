@@ -64,8 +64,6 @@ First of all, you will need to download these 2 folders:
 * In order to install database login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
 After that on mysql's shell prompt type:
 
-  `create database scisola;`
-
   `source scisola.sql;`
 
 ## EXECUTION
