@@ -63,8 +63,7 @@ First of all, you will need to download these 2 folders:
 Try the new ISOLA code `scisola_tools/ISOLA15` by following the same procedure and point scisola settings to the ISOLA15 directory.
 
 #### DATABASE
-* In order to install database, you have to source the database `scisola_tools/scisola.sql`.
-Login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
+* In order to install database, you have to source the database `scisola_tools/scisola.sql`. Login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
 After that, on mysql's shell prompt, type:
 
   `source scisola.sql;`
