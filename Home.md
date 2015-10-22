@@ -26,7 +26,7 @@ First of all, you will need to download these 2 folders:
 |:----------|:-------------|
 | **scisola** |  _contains the scisola source code_ |
 | **scisola_tools/ISOLA** | _contains the ISOLA source code calibrated for scisola software (actually scisola_tools/ISOLA)_|
-| **scisola_tools/ISOLA15 <span style="color:red">red writing</span>(new)** | _contains the ISOLA source code calibrated for scisola software (actually scisola_tools/ISOLA15)_|
+| **scisola_tools/ISOLA15 (new)** | _contains the new ISOLA source code calibrated for scisola software (actually scisola_tools/ISOLA15)_|
 | **scisola_tools/crustal.dat** | _a sample of the crustal model that will be used. You can modify it at your needs_ |
 | **scisola_tools/scisola.sql** | _the MySQL database schema of scisola database_ |
 
@@ -62,10 +62,13 @@ First of all, you will need to download these 2 folders:
 * You have to compile the ISOLA code by running the compile.sh but you need to have already installed the gfortran at your Linux OS. After running the script, 6 files will be created: gr_xyz, elemse, isola12c, norm12c, dsretc, kagan.
 
 #### DATABASE
-* In order to install database login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
-After that on mysql's shell prompt type:
+* In order to install database, you have to source the database (scisola_tools/scisola.sql).
+Login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
+After that, on mysql's shell prompt, type:
 
   `source scisola.sql;`
+
+In case of error in database try the alternative database: scisola_tools/scisola_alter.sql.
 
 ## EXECUTION
 
