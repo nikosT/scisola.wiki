@@ -60,15 +60,16 @@ First of all, you will need to download these 2 folders:
 
 #### ISOLA
 * You have to compile the ISOLA code by running the compile.sh but you need to have already installed the gfortran at your Linux OS. After running the script, 6 files will be created: gr_xyz, elemse, isola12c, norm12c, dsretc, kagan.
+Try the new ISOLA code `scisola_tools/ISOLA15` by following the same procedure and point scisola settings to the ISOLA15 directory.
 
 #### DATABASE
-* In order to install database, you have to source the database scisola_tools/scisola.sql.
+* In order to install database, you have to source the database `scisola_tools/scisola.sql`.
 Login by shell to mysql prompt by typing at the linux OS command prompt: `mysql -u root -p`.
 After that, on mysql's shell prompt, type:
 
   `source scisola.sql;`
 
-In case of error in database try the alternative database: scisola_tools/scisola_alter.sql.
+In case of error in database try the alternative database: `scisola_tools/scisola_alter.sql`.
 
 ## EXECUTION
 
