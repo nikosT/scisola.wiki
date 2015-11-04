@@ -14,6 +14,17 @@ To subscribe send a blank e-mail to: scisola+subscribe@googlegroups.com<br>
 To unsubscribe send a blank e-mail to: scisola+unsubscribe@googlegroups.com<br>
 To send a message send an e-mail to scisola@googlegroups.com
 
+## NEWS
+scisola2http (plugin to scisola)
+Features:
+* Real-time MT solutions monitoring
+* Quality value provision of the MT solution
+
+By using this script, scisola can update an html webpage with new MT solutions, in real-time.
+The webpage includes a google map containing marks with the solutions. A list with the latest 50 solutions, 
+and a solution review for each MT calculation.
+Take a look at the screenshots.
+
 ## DOWNLOADING
 
 First of all, you will need to download these 2 folders:
@@ -112,4 +123,9 @@ Review Screen:
 Search Screen:
 
 ![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-search.png)
+
+scisola2http plugin:
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
 
