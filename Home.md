@@ -23,7 +23,7 @@ Features:
 By using this script, scisola can update an html webpage with new MT solutions, in real-time.
 The webpage includes a google map containing marks with the solutions. A list with the latest 50 solutions, 
 and a solution review for each MT calculation. It can also run a simple HTTP server for quick view.
-Take a look at the [screnshots](#scisola2http).
+Take a look at the [screenshots](#scisola2http).
 ## DOWNLOADING
 
 First of all, you will need to download these 2 folders:
@@ -127,7 +127,6 @@ Search Screen:
 
 
 #scisola2http
-scisola2http plugin:
 
 ![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
 ![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/2.png)
