@@ -124,8 +124,14 @@ Search Screen:
 
 ![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/Screenshot-search.png)
 
-scisola2http plugin:
-![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
-![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
-![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
 
+scisola2http plugin:
+
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/1.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/2.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/3.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/4.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/5.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/6.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/7.png)
+![scisola_search](https://github.com/nikosT/scisola/blob/master/scisola_tools/screenshots/8.png)
