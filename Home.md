@@ -24,6 +24,7 @@ By using this script, scisola can update an html webpage with new MT solutions, 
 The webpage includes a google map containing marks with the solutions. A list with the latest 50 solutions, 
 and a solution review for each MT calculation. It can also run a simple HTTP server for quick view.
 Take a look at the [screenshots](#scisola2http).
+Quality is defined according to procedure followed in the Geodynamical Institute at the National Observatory of Athens (GI-NOA) for manual MT solutions (Scognamiglio et al, 2009). Development of this scisola plugin was supported by GI-NOA.
 ## DOWNLOADING
 
 First of all, you will need to download these 2 folders:
