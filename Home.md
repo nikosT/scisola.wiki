@@ -3,7 +3,7 @@ User Guide
 
 ***
 ## scisola web page
-http://students.ceid.upatras.gr/~triantafyl/scisola/
+http://students.ceid.upatras.gr/~triantafyl/scisola/<br>
 http://www.cslab.ntua.gr/~ntriantafyl/scisola/  (mirror)
 
 ## more
