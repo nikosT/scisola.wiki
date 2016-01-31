@@ -4,6 +4,7 @@ User Guide
 ***
 ## scisola web page
 http://students.ceid.upatras.gr/~triantafyl/scisola/
+http://www.cslab.ntua.gr/~ntriantafyl/scisola/  (mirror)
 
 ## more
 A more extensive description of scisola can be found here:<br>
