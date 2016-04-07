@@ -48,7 +48,7 @@ First of all, you will need to download these 2 folders:
 #### Python
 * You need to install these python libraries (some of them are already installed):
     + PyQt4 (4.8.4)
-    + ObsPy (1.0.0)
+    + ObsPy (1.0.1)
     + matplotlib (1.3.1)
     + numpy (1.7.1)
     + multiprocessing (0.70a1)
