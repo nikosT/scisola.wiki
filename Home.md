@@ -49,13 +49,13 @@ First of all, you will need to download these 2 folders:
 * You need to install these python libraries (some of them are already installed):
     + PyQt4 (4.8.4)
     + ObsPy (1.0.1)
-    + matplotlib (1.3.1)
-    + numpy (1.7.1)
+    + matplotlib (1.5.1)
+    + numpy (1.11.0)
     + multiprocessing (0.70a1)
     + MySQLdb (1.2.3)
     + psycopg2 (2.5.1)
     + logging (0.5.1.2)
-    + distutils (2.7.4)
+    + distutils (2.7.6)
     + decimal (1.7)
     + mpl_toolkits
     + PIL
