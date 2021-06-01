@@ -1,7 +1,11 @@
-Use the newer and more enchanced version, named Gisola, which is available at https://github.com/nikosT/Gisola/
+Use the newer and more enchanced version, named Gisola, which is available at https://github.com/nikosT/Gisola
 
-<img src="https://github.com/nikosT/Gisola/blob/main/gisola.png" width="50%"/>
+<a href="https://github.com/nikosT/Gisola">
+<img src="https://github.com/nikosT/Gisola/blob/main/gisola.png" width="30%"/>
+</a>
+<br/><br/><br/>
 
+***
 
 The scisola software is no longer maintained. 
 
