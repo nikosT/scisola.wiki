@@ -1,3 +1,10 @@
+Use the newer and more enchanced version, named Gisola, which is available at https://github.com/nikosT/Gisola/
+
+<img src="https://github.com/nikosT/Gisola/blob/main/gisola.png" width="50%"/>
+
+
+The scisola software is no longer maintained. 
+
 ![scisola](https://github.com/nikosT/scisola/blob/master/scisola_dev/dsg/logo/logo5.png)
 User Guide
 
